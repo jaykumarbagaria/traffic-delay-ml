@@ -1,0 +1,17 @@
+<configuration>
+
+<input>
+    <net-file value="intersection.net.xml"/>
+    <route-files value="routes.rou.xml"/>
+</input>
+
+<time>
+    <begin value="0"/>
+    <end value="3600"/>
+</time>
+
+<output>
+    <tripinfo-output value="../data/tripinfo.xml"/>
+</output>
+
+</configuration>
